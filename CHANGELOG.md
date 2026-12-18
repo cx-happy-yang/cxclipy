@@ -2,6 +2,11 @@
 
 All notable changes to CxCliPy will be documented in this file.
 
+## [0.8.3] - 2026-12-18
+
+### Changed
+- Update CheckmarxPythonSDK from 1.9.4 to 1.9.6
+
 ## [0.8.2] - 2026-11-27
 
 ### Fixed

@@ -1,4 +1,4 @@
-curl -LO https://github.com/HappyY19/cxclipy/releases/download/v0.8.2/CxCliPy
+curl -LO https://github.com/HappyY19/cxclipy/releases/download/v0.8.3/CxCliPy
 ls -lah
 chmod +x ./CxCliPy
 source ~/.secrets
