@@ -1,2 +1,2 @@
-CheckmarxPythonSDK==1.9.4
+CheckmarxPythonSDK==1.9.6
 GitPython==3.1.45
